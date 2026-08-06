@@ -1,0 +1,692 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="so101_7motor_shapr">
+  <material name="base">
+    <color rgba="0.65 0.65 0.68 1" />
+  </material>
+  <material name="shoulder">
+    <color rgba="0.95 0.55 0.10 1" />
+  </material>
+  <material name="upper_arm">
+    <color rgba="0.20 0.65 0.95 1" />
+  </material>
+  <material name="elbow_rotate">
+    <color rgba="0.70 0.30 0.90 1" />
+  </material>
+  <material name="lower_arm">
+    <color rgba="0.20 0.80 0.35 1" />
+  </material>
+  <material name="wrist">
+    <color rgba="0.95 0.85 0.10 1" />
+  </material>
+  <material name="gripper">
+    <color rgba="0.95 0.30 0.30 1" />
+  </material>
+  <material name="jaw">
+    <color rgba="0.15 0.80 0.80 1" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-1.27970438e-05 0.0225777908 0.0324315421" rpy="0 0 0" />
+      <mass value="0.147" />
+      <inertia ixx="0.000153230903" ixy="-2.68942846e-07" ixz="-6.79804274e-09" iyy="0.000137490923" iyz="-1.60038063e-05" izz="0.000154882703" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/base_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="base" />
+    </visual>
+    <collision name="base_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_11">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_11.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="base_link_collision_12">
+      <geometry>
+        <mesh filename="meshes/collision/base_link_collision_12.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="shoulder_link">
+    <inertial>
+      <origin xyz="0.000631507965 -0.0311618718 0.0220963098" rpy="0 0 0" />
+      <mass value="0.100006" />
+      <inertia ixx="9.87047293e-05" ixy="5.87007086e-08" ixz="-2.20073044e-06" iyy="9.68395132e-05" iyz="4.24812185e-06" izz="2.73166043e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/shoulder_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="shoulder" />
+    </visual>
+    <collision name="shoulder_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="shoulder_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/shoulder_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_arm_link">
+    <inertial>
+      <origin xyz="0.00687165371 0.0773668452 0.000598963301" rpy="0 0 0" />
+      <mass value="0.103" />
+      <inertia ixx="0.000174267223" ixy="4.06948532e-07" ixz="3.22271955e-08" iyy="4.29694569e-05" iyz="-1.31422799e-05" izz="0.000192115576" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/upper_arm_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="upper_arm" />
+    </visual>
+    <collision name="upper_arm_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_11">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_11.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="upper_arm_link_collision_12">
+      <geometry>
+        <mesh filename="meshes/collision/upper_arm_link_collision_12.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="elbow_rotate_link">
+    <inertial>
+      <origin xyz="0.00793589436 -0.0433690161 0.0153655913" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="7.41803507e-05" ixy="1.98488313e-06" ixz="-5.31351592e-07" iyy="4.09084064e-05" iyz="1.81057694e-05" izz="7.15540539e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/elbow_rotate_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="elbow_rotate" />
+    </visual>
+    <collision name="elbow_rotate_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_11">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_11.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="elbow_rotate_link_collision_12">
+      <geometry>
+        <mesh filename="meshes/collision/elbow_rotate_link_collision_12.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_arm_link">
+    <inertial>
+      <origin xyz="0.00121687671 -0.0366735533 -0.00167533589" rpy="0 0 0" />
+      <mass value="0.104" />
+      <inertia ixx="7.3181015e-05" ixy="1.67284244e-06" ixz="-2.06409243e-07" iyy="2.56165627e-05" iyz="8.60530722e-06" izz="7.99353451e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/lower_arm_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="lower_arm" />
+    </visual>
+    <collision name="lower_arm_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="lower_arm_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/lower_arm_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="wrist_link">
+    <inertial>
+      <origin xyz="0.0180787377 -0.0345250955 0.000402195012" rpy="0 0 0" />
+      <mass value="0.079" />
+      <inertia ixx="2.74020909e-05" ixy="6.55704912e-06" ixz="-8.40904161e-08" iyy="3.15535043e-05" iyz="2.33021862e-07" izz="4.87947905e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/wrist_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="wrist" />
+    </visual>
+    <collision name="wrist_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="wrist_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/wrist_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="gripper_link">
+    <inertial>
+      <origin xyz="0.000827865735 -0.036644856 -0.00564137536" rpy="0 0 0" />
+      <mass value="0.087" />
+      <inertia ixx="5.42371481e-05" ixy="3.47598122e-07" ixz="1.7153104e-07" iyy="3.53009364e-05" iyz="-8.45051187e-06" izz="3.85691976e-05" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/gripper_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="gripper" />
+    </visual>
+    <collision name="gripper_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_07">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_07.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_08">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_08.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_09">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_09.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_10">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_10.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_11">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_11.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_12">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_12.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_13">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_13.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_14">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_14.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_15">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_15.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="gripper_link_collision_16">
+      <geometry>
+        <mesh filename="meshes/collision/gripper_link_collision_16.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="moving_jaw_link">
+    <inertial>
+      <origin xyz="-0.00838406923 -0.00158973054 0.027539668" rpy="0 0 0" />
+      <mass value="0.012" />
+      <inertia ixx="5.63183185e-06" ixy="-3.84038401e-08" ixz="2.52526464e-07" iyy="7.06364317e-06" iyz="3.23804642e-07" izz="1.98817422e-06" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/moving_jaw_link.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="jaw" />
+    </visual>
+    <collision name="moving_jaw_link_collision_01">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_01.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="moving_jaw_link_collision_02">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_02.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="moving_jaw_link_collision_03">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_03.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="moving_jaw_link_collision_04">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_04.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="moving_jaw_link_collision_05">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_05.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <collision name="moving_jaw_link_collision_06">
+      <geometry>
+        <mesh filename="meshes/collision/moving_jaw_link_collision_06.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="base_link" />
+    <child link="shoulder_link" />
+    <origin xyz="-0.00010 -0.00746 0.05514" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.91986" upper="1.91986" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="shoulder_lift" type="revolute">
+    <parent link="shoulder_link" />
+    <child link="upper_arm_link" />
+    <origin xyz="-0.00627 -0.03132 0.06462" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.296706" upper="3.316126" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="elbow_flex" type="revolute">
+    <parent link="upper_arm_link" />
+    <child link="elbow_rotate_link" />
+    <origin xyz="-0.00154 0.11281 0.02405" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.14159" upper="3.14159" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="elbow_rotate" type="revolute">
+    <parent link="elbow_rotate_link" />
+    <child link="lower_arm_link" />
+    <origin xyz="0.00853 -0.06609 0.00301" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.14159" upper="3.14159" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="wrist_flex" type="revolute">
+    <parent link="lower_arm_link" />
+    <child link="wrist_link" />
+    <origin xyz="-0.00635 -0.06833 0.00124" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.65806" upper="1.65806" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="wrist_roll" type="revolute">
+    <parent link="wrist_link" />
+    <child link="gripper_link" />
+    <origin xyz="0.01069 -0.05076 0.00007" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.74385" upper="2.84121" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <joint name="gripper" type="revolute">
+    <parent link="gripper_link" />
+    <child link="moving_jaw_link" />
+    <origin xyz="0.00923 -0.03392 0.02007" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.174533" upper="1.74533" effort="3.35" velocity="4.71" />
+    <dynamics damping="0.60" friction="0.052" />
+  </joint>
+  <transmission name="shoulder_pan_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="shoulder_pan">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor1">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="shoulder_lift_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="shoulder_lift">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor2">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="elbow_flex_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="elbow_flex">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor3">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="wrist_flex_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="wrist_flex">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor4">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="wrist_roll_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="wrist_roll">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor5">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="gripper_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="gripper">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor6">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+  <transmission name="elbow_rotate_trans">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="elbow_rotate">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="motor7">
+      <hardwareInterface>hardware_interface/PositionJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+</robot>
