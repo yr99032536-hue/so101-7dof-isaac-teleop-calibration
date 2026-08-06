@@ -4,9 +4,9 @@
 
 ## 데모
 
-[텔레오퍼레이션 및 각도 보정 영상](media/teleoperation-calibration-demo.webm)
+![SO-101 7DOF Isaac Sim 텔레오퍼레이션 및 각도 보정 데모](media/teleoperation-calibration-demo.gif)
 
-<video src="media/teleoperation-calibration-demo.webm" controls width="800"></video>
+위 미리보기는 GitHub README에서 바로 재생되는 40초 GIF입니다. 원본 WebM 영상도 `media/teleoperation-calibration-demo.webm`에 함께 포함되어 있습니다.
 
 ## 포함 파일
 
@@ -16,7 +16,8 @@
 - `scripts/run_monitor.sh`: 별도 각도 모니터 실행
 - `urdf/so101_7motor_shapr.urdf`: 현재 사용한 7DOF URDF
 - `urdf/meshes/`: URDF가 참조하는 시각·충돌 메시
-- `media/teleoperation-calibration-demo.webm`: 동작 영상
+- `media/teleoperation-calibration-demo.gif`: GitHub README에서 바로 재생되는 데모
+- `media/teleoperation-calibration-demo.webm`: 원본 화질 동작 영상
 
 ## 현재 하드웨어 매핑
 
