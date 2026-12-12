@@ -1,23 +1,23 @@
-# SO-101 7DOF Isaac Sim 텔레오퍼레이션 각도 보정
+<h1 align="center">SO-101 리더 암의 각도 보정</h1>
+<p align="center"><strong>Feetech STS3215 · Isaac Sim 5.1 · 7 DOF</strong></p>
 
-실물 SO-101 리더 암의 Feetech STS3215 위치를 읽어 Isaac Sim의 7DOF SO-101 URDF에 실시간으로 전달하는 예제입니다. 실물 그리퍼 모터는 현재 제외되어 있으며 시뮬레이션 그리퍼는 고정 각도로 유지됩니다.
+실물 리더 암의 모터 6개에서 위치를 읽어 시뮬레이션 관절 6개에 전달합니다. 일곱 번째 관절인 그리퍼는 50°로 고정합니다. 손목은 중점 양쪽의 실제 이동 범위가 달라 방향별로 다른 배율을 적용합니다.
+
+![손목 굽힘의 세 기준점과 구간별 배율. 측정값 −0.68도를 목표 각도 0도로 변환합니다.](docs/figures/overview.svg)
+
+[동작 영상](#데모) · [서보 ID와 보정값](#현재-하드웨어-매핑) · [실행](#실행) · [보정 방법](#각도-보정-방법)
 
 ## 데모
 
-![SO-101 7DOF Isaac Sim 텔레오퍼레이션 및 각도 보정 데모](media/teleoperation-calibration-demo.gif)
+![리더 암을 따라 움직이는 Isaac Sim의 SO-101](media/teleoperation-calibration-demo.gif)
 
-위 미리보기는 GitHub README에서 바로 재생되는 40초 GIF입니다. 원본 WebM 영상도 `media/teleoperation-calibration-demo.webm`에 함께 포함되어 있습니다.
+[40초 데모 원본 보기 · WebM](media/teleoperation-calibration-demo.webm)
 
-## 포함 파일
+## 데이터가 흐르는 경로
 
-- `scripts/teleop_standalone.py`: Feetech 모터 위치 읽기, 각도 매핑, Isaac Sim Articulation 제어
-- `scripts/monitor_motor_angles.py`: raw 각도, 관측 범위, 배율, 오프셋, 최종 명령의 실시간 터미널 표시
-- `scripts/run_teleop.sh`: Isaac Sim 텔레오퍼레이션 실행
-- `scripts/run_monitor.sh`: 별도 각도 모니터 실행
-- `urdf/so101_7motor_shapr.urdf`: 현재 사용한 7DOF URDF
-- `urdf/meshes/`: URDF가 참조하는 시각·충돌 메시
-- `media/teleoperation-calibration-demo.gif`: GitHub README에서 바로 재생되는 데모
-- `media/teleoperation-calibration-demo.webm`: 원본 화질 동작 영상
+[텔레오퍼레이션 프로세스](scripts/teleop_standalone.py)가 시리얼 포트를 열고 위치를 읽습니다. 각도를 보정해 [URDF의 관절](urdf/so101_7motor_shapr.urdf)에 전달한 뒤 측정값과 최종 명령을 JSON에 기록합니다. [모니터](scripts/monitor_motor_angles.py)는 이 파일만 읽으므로 같은 포트를 다시 열지 않습니다.
+
+**손목 관절의 순서와 서보 ID가 서로 바뀝니다.** 5번 관절의 굽힘은 ID 6이고, 6번 관절의 회전은 ID 5입니다. 아래 값은 실험에 사용한 리더 암에서 측정했습니다.
 
 ## 현재 하드웨어 매핑
 
@@ -33,13 +33,7 @@
 | 6 | `wrist_roll` | 5 | scale `3.2`, offset `-20.625°` |
 | 7 | `gripper` | 없음 | 시뮬레이션 `50°` 고정 |
 
-`wrist_flex`는 중점 기준 원본 좌우 폭이 다르므로 구간별 배율을 사용합니다.
-
-- raw `-56.54°` → 명령 `-95°`
-- raw `-0.68°` → 명령 `0°`
-- raw `+58.20°` → 명령 `+95°`
-- 음수 방향 scale: `1.70068`
-- 양수 방향 scale: `1.61345`
+손목 굽힘(`wrist_flex`)은 측정값에서 중점 −0.68°를 먼저 뺍니다. 그 차이가 음수이면 1.70068을, 양수이면 1.61345를 곱합니다.
 
 ## 요구 사항
 
