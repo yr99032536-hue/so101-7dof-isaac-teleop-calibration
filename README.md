@@ -48,10 +48,10 @@
 - Feetech STS3215 버스, 기본 포트 `/dev/ttyACM0`
 - 기본 baudrate `1,000,000`
 
-Isaac Sim Python 환경에 SDK가 없다면 해당 환경에서 설치합니다.
+Isaac Sim Python 환경을 활성화하고 필요한 패키지를 설치합니다. 별도 실행 파일을 쓰는 경우 `export ISAAC_PYTHON="/path/to/isaac/python.sh"`로 지정하세요.
 
 ```bash
-/home/iy/miniconda3/envs/isaacsim-5.1/bin/python -m pip install scservo-sdk
+"${ISAAC_PYTHON:-python}" -m pip install scservo-sdk numpy
 ```
 
 ## 실행
@@ -59,7 +59,6 @@ Isaac Sim Python 환경에 SDK가 없다면 해당 환경에서 설치합니다.
 첫 번째 터미널에서 텔레오퍼레이션을 실행합니다.
 
 ```bash
-chmod +x scripts/*.sh
 ./scripts/run_teleop.sh
 ```
 
@@ -69,7 +68,7 @@ chmod +x scripts/*.sh
 ./scripts/run_monitor.sh
 ```
 
-Isaac Sim Python 경로가 다르면 환경변수로 지정합니다.
+실행기는 `ISAAC_PYTHON`, `ISAAC_ENV/bin/python`, 활성화된 가상환경, `~/miniconda3/envs/isaacsim-5.1/bin/python`, `python3` 순으로 선택합니다. 현재 셸에서 한 번만 지정하려면 다음처럼 실행합니다.
 
 ```bash
 ISAAC_PYTHON=/path/to/isaac/python ./scripts/run_teleop.sh
