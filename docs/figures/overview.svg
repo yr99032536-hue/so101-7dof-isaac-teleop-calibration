@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img"><title>SO-101 손목 굽힘 각도 보정</title>
+<rect x="0" y="0" width="960" height="420" rx="20" fill="#101E30" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="28" width="8" height="24" rx="3" fill="#60E4CE" stroke="none" stroke-width="1.5"/>
+<text x="56" y="48" fill="#F6FAFF" text-anchor="start" font-size="22" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="700">손목 굽힘은 중점을 기준으로 나눠 보정</text>
+<text x="928" y="47" fill="#B9CCDF" text-anchor="end" font-size="17" font-family="Consolas,monospace" font-weight="500">WRIST FLEX   /   ID 6</text>
+<path d="M32 72 H928" stroke="#425C75" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="32" y="96" width="510" height="298" rx="14" fill="#152A41" stroke="#425C75" stroke-width="1.5"/>
+<path d="M114 141 V339 H492 M114 240 H492 M298 141 V339" stroke="#425C75" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M114 141 H492 M492 141 V339" stroke="#425C75" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="98" y="148" fill="#B9CCDF" text-anchor="end" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">+95°</text>
+<text x="98" y="246" fill="#B9CCDF" text-anchor="end" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">0°</text>
+<text x="98" y="345" fill="#B9CCDF" text-anchor="end" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">−95°</text>
+<text x="114" y="370" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">−56.54°</text>
+<text x="298" y="370" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">−0.68°</text>
+<text x="492" y="370" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">58.20°</text>
+<text x="54" y="122" fill="#F6FAFF" text-anchor="start" font-size="16" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">목표 각도</text>
+<text x="514" y="388" fill="#B9CCDF" text-anchor="end" font-size="14" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">측정값</text>
+<path d="M114 339 L298 240" stroke="#FFCE7F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M298 240 L492 141" stroke="#60E4CE" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="114" cy="339" r="7" fill="#FFCE7F" stroke="none" stroke-width="2"/>
+<circle cx="298" cy="240" r="7" fill="#F6FAFF" stroke="none" stroke-width="2"/>
+<circle cx="492" cy="141" r="7" fill="#60E4CE" stroke="none" stroke-width="2"/>
+<text x="193" y="268" fill="#FFCE7F" text-anchor="middle" font-size="19" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">× 1.70068</text>
+<text x="404" y="223" fill="#60E4CE" text-anchor="middle" font-size="19" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="600">× 1.61345</text>
+<rect x="572" y="96" width="356" height="79" rx="13" fill="#1C324A" stroke="#425C75" stroke-width="1.5"/>
+<text x="750.0" y="130.5" fill="#86BDFF" text-anchor="middle" font-size="23" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="700">실물 리더 암</text>
+<text x="750.0" y="159.5" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">STS3215 위치 6개</text>
+<path d="M750 175 L750 197" stroke="#B9CCDF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M744.0 187.0 L750 197 L756.0 187.0" stroke="#B9CCDF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="572" y="203" width="356" height="79" rx="13" fill="#1C324A" stroke="#425C75" stroke-width="1.5"/>
+<text x="750.0" y="237.5" fill="#FFCE7F" text-anchor="middle" font-size="23" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="700">관절별 보정</text>
+<text x="750.0" y="266.5" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">방향 · 배율 · 오프셋</text>
+<path d="M750 282 L750 306" stroke="#B9CCDF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M744.0 296.0 L750 306 L756.0 296.0" stroke="#B9CCDF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="572" y="312" width="356" height="82" rx="13" fill="#1C324A" stroke="#425C75" stroke-width="1.5"/>
+<text x="750.0" y="348.0" fill="#60E4CE" text-anchor="middle" font-size="23" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="700">Isaac Sim · 7관절</text>
+<text x="750.0" y="377.0" fill="#B9CCDF" text-anchor="middle" font-size="18" font-family="Arial,Apple SD Gothic Neo,Malgun Gothic,Noto Sans CJK KR,sans-serif" font-weight="500">그리퍼는 50° 고정</text>
+</svg>
