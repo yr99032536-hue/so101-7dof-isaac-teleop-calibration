@@ -13,6 +13,7 @@ import math
 import os
 import sys
 import time
+import tempfile
 from pathlib import Path
 
 from isaacsim import SimulationApp
@@ -33,7 +34,11 @@ URDF_PATH = str(REPO_ROOT / "urdf" / "so101_7motor_shapr.urdf")
 SERIAL_PORT = os.environ.get("SO101_SERIAL_PORT", "/dev/ttyACM0")
 BAUDRATE = int(os.environ.get("SO101_BAUDRATE", "1000000"))
 FPS = int(os.environ.get("SO101_FPS", "30"))
-STATUS_PATH = os.environ.get("SO101_STATUS_PATH", "/tmp/so101_7dof_motor_status.json")
+STATUS_PATH = Path(
+    os.environ.get("SO101_STATUS_PATH") or Path(tempfile.gettempdir()) / "so101_7dof_motor_status.json"
+).expanduser().resolve()
+
+STATUS_PATH.parent.mkdir(parents=True, exist_ok=True)
 
 # 관절별 매핑 설정: (motor_id, joint_name, invert, scale, offset_deg)
 MAPPING = [
@@ -123,10 +128,16 @@ def write_status(
             "command_deg": mapped.get(mid),
         }
     payload = {"timestamp": time.time(), "motors": motors}
-    temp_path = f"{STATUS_PATH}.tmp"
-    with open(temp_path, "w", encoding="utf-8") as status_file:
-        json.dump(payload, status_file, ensure_ascii=False)
-    os.replace(temp_path, STATUS_PATH)
+    status_file = tempfile.NamedTemporaryFile(
+        mode="w", dir=STATUS_PATH.parent, encoding="utf-8", delete=False
+    )
+    temp_path = Path(status_file.name)
+    try:
+        with status_file:
+            json.dump(payload, status_file, ensure_ascii=False)
+        os.replace(temp_path, STATUS_PATH)
+    finally:
+        temp_path.unlink(missing_ok=True)
 
 # ── Isaac Sim URDF 로드 & Articulation 초기화 ──
 import omni.kit.commands
