@@ -87,7 +87,7 @@ SO101_FPS=30 \
 
 방향이 반대면 `MAPPING`의 `invert`를 변경합니다. 좌우 범위가 대칭이면 `scale`과 `offset`으로 선형 보정하고, 비대칭이면 `PIECEWISE_MAPPING`처럼 중점 양쪽에 다른 배율을 적용합니다.
 
-라이브 상태는 기본적으로 `/tmp/so101_7dof_motor_status.json`에 저장됩니다. 모니터에는 관절 순서와 실제 Servo ID가 따로 표시됩니다.
+라이브 상태는 시스템 임시 폴더의 `so101_7dof_motor_status.json`에 저장됩니다. 별도 위치를 쓰려면 두 터미널에서 `SO101_STATUS_PATH`를 같은 절대 경로로 설정하세요. 상위 폴더는 자동 생성됩니다. 모니터에는 관절 순서와 실제 Servo ID가 따로 표시됩니다.
 
 ## 주의 사항
 

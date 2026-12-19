@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """텔레오퍼레이션 프로세스가 공유한 모터 각도를 별도 터미널에 표시한다."""
 
+from pathlib import Path
+
 import json
 import os
 import time
+import tempfile
 
-STATUS_PATH = os.environ.get("SO101_STATUS_PATH", "/tmp/so101_7dof_motor_status.json")
+STATUS_PATH = Path(
+    os.environ.get("SO101_STATUS_PATH") or Path(tempfile.gettempdir()) / "so101_7dof_motor_status.json"
+).expanduser().resolve()
 REFRESH_SECONDS = 0.2
 observed_ranges = {}
 DISPLAY_ORDER = [(1, "1"), (2, "2"), (3, "3"), (4, "4"), (5, "6"), (6, "5")]
