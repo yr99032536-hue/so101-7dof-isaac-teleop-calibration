@@ -13,13 +13,13 @@
 
 **[YouTube에서 보기 · 40초](https://www.youtube.com/watch?v=55e3oxdlEeM)** · [MP4 내려받기](https://github.com/yr99032536-hue/so101-7dof-isaac-teleop-calibration/raw/refs/heads/main/docs/media/so101-teleoperation.mp4) · [원본 WebM](media/teleoperation-calibration-demo.webm) · [기존 GIF](media/teleoperation-calibration-demo.gif)
 
-오른쪽 표의 `raw각도`와 `최종명령`을 비교하면서 왼쪽 로봇팔이 어떻게 움직이는지 보세요. 화면에는 촬영 당시의 설정이 표시됩니다. 현재 코드의 보정값은 [하드웨어 매핑](#현재-하드웨어-매핑)에서 확인할 수 있습니다.
+왼쪽은 시뮬레이션 관절의 움직임입니다. 오른쪽 표의 `raw각도`는 리더 암의 측정값이고 `최종명령`은 보정 후 시뮬레이터에 전달한 각도입니다. 영상은 촬영 당시 설정을 사용했습니다. 현재 보정값은 [하드웨어 매핑](#현재-하드웨어-매핑)에서 확인할 수 있습니다.
 
-## 데이터가 흐르는 경로
+## 서보 입력과 관절 명령
 
-[텔레오퍼레이션 프로세스](scripts/teleop_standalone.py)가 시리얼 포트를 열고 위치를 읽습니다. 각도를 보정해 [URDF의 관절](urdf/so101_7motor_shapr.urdf)에 전달한 뒤 측정값과 최종 명령을 JSON에 기록합니다. [모니터](scripts/monitor_motor_angles.py)는 이 파일만 읽으므로 같은 포트를 다시 열지 않습니다.
+[텔레오퍼레이션 프로세스](scripts/teleop_standalone.py)가 시리얼 포트를 열고 위치를 읽습니다. 각도를 보정해 [URDF의 관절](urdf/so101_7motor_shapr.urdf)에 전달한 뒤 측정값과 최종 명령을 JSON에 기록합니다. [모니터](scripts/monitor_motor_angles.py)는 이 JSON에서 각도를 읽습니다. 시리얼 포트는 텔레오퍼레이션 프로세스가 전용으로 사용합니다.
 
-**손목 관절의 순서와 서보 ID가 서로 바뀝니다.** 5번 관절의 굽힘은 ID 6이고, 6번 관절의 회전은 ID 5입니다. 아래 값은 실험에 사용한 리더 암에서 측정했습니다.
+손목의 굽힘과 회전은 **관절 번호와 서보 ID가 서로 반대**입니다. 5번 관절의 굽힘은 ID 6, 6번 관절의 회전은 ID 5에 연결됩니다.
 
 ## 현재 하드웨어 매핑
 
@@ -93,6 +93,6 @@ SO101_FPS=30 \
 
 ## 주의 사항
 
-- 별도 프로그램에서 같은 시리얼 포트를 동시에 열지 마십시오. 모니터는 시리얼 포트를 열지 않고 공유 JSON만 읽습니다.
+- 시리얼 포트는 텔레오퍼레이션 프로세스 하나에서만 사용하십시오.
 - 처음 실행할 때는 로봇을 충돌 없는 자세에 놓고 저속으로 각 관절 방향을 확인하십시오.
 - 이 저장소의 보정값은 현재 테스트한 개별 리더 암 기준입니다. 다른 암은 raw 최소·중점·최대값을 다시 측정해야 합니다.
