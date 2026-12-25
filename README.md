@@ -9,9 +9,11 @@
 
 ## 데모
 
-![리더 암을 따라 움직이는 Isaac Sim의 SO-101](media/teleoperation-calibration-demo.gif)
+[![리더 암의 실시간 모터 값에 따라 자세를 바꾸는 Isaac Sim 속 SO-101](docs/media/so101-teleoperation.webp)](https://github.com/yr99032536-hue/so101-7dof-isaac-teleop-calibration/raw/refs/heads/main/docs/media/so101-teleoperation.mp4)
 
-[40초 데모 원본 보기 · WebM](media/teleoperation-calibration-demo.webm)
+**[각도 보정 시연 내려받기 · MP4, 40초](https://github.com/yr99032536-hue/so101-7dof-isaac-teleop-calibration/raw/refs/heads/main/docs/media/so101-teleoperation.mp4)** · [원본 WebM](media/teleoperation-calibration-demo.webm) · [기존 GIF](media/teleoperation-calibration-demo.gif)
+
+오른쪽 표의 `raw각도`와 `최종명령`을 비교하면서 왼쪽 로봇팔이 어떻게 움직이는지 보세요. 화면에는 촬영 당시의 설정이 표시됩니다. 현재 코드의 보정값은 [하드웨어 매핑](#현재-하드웨어-매핑)에서 확인할 수 있습니다.
 
 ## 데이터가 흐르는 경로
 
